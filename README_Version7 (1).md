@@ -99,11 +99,3 @@ This project is licensed under the MIT License — see the LICENSE file. MIT is 
 - Email: keishawnnavanvalkenburg98@gmail.com
 
 ---
-
-If you'd like, I can:
-- Create the GitHub repo and push these files for you (tell me the repo owner/name).
-- Scaffold a React Native starter instead of Swift if you prefer one codebase for mobile.
-- Add GitHub Actions CI and a build badge.
-- Generate the initial issues on GitHub for you.
-
-I'm happy to update any wording, the project name, or the badges — tell me what you want changed and I’ll apply it.
